@@ -1,0 +1,6 @@
+@TodoApiMongo_HostAddress = http://localhost:5207
+
+GET {{TodoApiMongo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
